@@ -53,6 +53,8 @@ h1, h2, .brand, .count b { font-family: ui-rounded, "SF Pro Rounded", system-ui,
   .bar { column-gap: 0.8rem; font-size: 0.92rem; }
   .bar a.brand { gap: 0.4rem; font-size: 1.05rem; }
   .brand img { width: 1.6rem; height: 1.6rem; }
+  /* Only the globe, so everything fits in one row. */
+  .langs summary span { display: none; }
 }
 
 footer { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 4rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
@@ -113,3 +115,20 @@ details { border-top: 1px solid var(--line); }
 details:last-of-type { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; padding-block: 0.9rem; font-weight: 600; }
 details > :last-child { margin-bottom: 1.25rem; }
+
+/* Language menu */
+details.langs { position: relative; border: 0; }
+.langs summary { display: flex; align-items: center; gap: 0.4rem; padding-block: 0.4rem; color: var(--muted); font-weight: 400; list-style: none; }
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary::after { content: ""; width: 0.4rem; height: 0.4rem; margin-top: -0.2rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.langs summary:hover, .langs[open] summary { color: var(--text); }
+.langs[open] summary::after { margin-top: 0.2rem; transform: rotate(225deg); }
+.langs ul { position: absolute; right: 0; top: 100%; z-index: 1; min-width: 10rem; margin: 0.25rem 0 0; padding: 0.4rem; list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: 0.9rem; box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.18); }
+.langs li a { display: block; padding: 0.5rem 0.75rem; border-radius: 0.55rem; }
+.langs li a:hover { background: var(--bg); }
+.langs li a[aria-current] { font-weight: 600; }
+
+/* On very narrow screens the menu can wrap. Keep it on the right, or its list would be cut off. */
+@media (max-width: 23rem) {
+  .langs { margin-left: auto; }
+}
