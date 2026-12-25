@@ -18,7 +18,7 @@ Replace these placeholders in all `.html` files:
 | `+49 152 0475 9822` | Public phone number |
 | `[EMAIL PROVIDER]` | Company that hosts your email |
 | `[SUPERVISORY AUTHORITY]` | Data protection authority of your federal state |
-| `[VAT ID]` | VAT ID. If you have none, delete the section from both `impressum.html` files |
+| `DE460553716` | VAT ID. If you have none, delete the section from both `impressum.html` files |
 
 Find any that are left:
 
