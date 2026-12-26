@@ -6,24 +6,10 @@ pages in `de/`, `es/` and `fr/`.
 
 **The legal texts are a template, not legal advice.** Have them checked before you rely on them.
 
-## Before publishing
+## Contact details
 
-Replace these placeholders in all `.html` files:
-
-| Placeholder | Meaning |
-|---|---|
-| `Taha Obed` | First and last name |
-| `[TODO]` | Street and house number |
-| `[POSTCODE CITY]` | Postcode and city |
-| `debcoder@outlook.de` | Public contact email |
-| `+49 152 0475 9822` | Public phone number |
-| `[EMAIL PROVIDER]` | Company that hosts your email |
-| `[SUPERVISORY AUTHORITY]` | Data protection authority of your federal state |
-| `DE460553716` | VAT ID. If you have none, delete the section from all `impressum.html` files |
-
-Find any that are left:
-
-    grep -rnE '\[[A-Z ]+\]' --include='*.html' .
+Name, address, email, phone and VAT ID are in all `impressum.html` and `privacy.html` files; the email
+is also in `support.html`. If one changes, update it in all four languages, and in App Store Connect too.
 
 ## When something changes
 
