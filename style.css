@@ -101,6 +101,7 @@ tbody th { font-weight: 400; color: var(--muted); }
 @media (min-width: 48rem) {
   .hero { grid-template-columns: 1.1fr 1fr; gap: 4rem; padding-block: 4rem 5rem; }
   .features { grid-template-columns: 1fr 1fr; }
+  .features > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* Text pages */
