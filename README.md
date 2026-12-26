@@ -1,7 +1,8 @@
 # Sincora website
 
-Static website for the iOS app Sincora: plain HTML and one CSS file, no build step, no JavaScript,
-nothing loaded from other servers. English pages are in the root folder, German, Spanish and French
+Static website for the iOS app Sincora: plain HTML and one CSS file, no build step, nothing loaded
+from other servers. The only script, `language.js`, opens the start page in the browser's language.
+Links to the start page must point to `index.html`, not to the folder, or it runs again. English pages are in the root folder, German, Spanish and French
 pages in `de/`, `es/` and `fr/`.
 
 **The legal texts are a template, not legal advice.** Have them checked before you rely on them.
